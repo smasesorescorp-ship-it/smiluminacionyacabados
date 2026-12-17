@@ -67,6 +67,15 @@
  ],
  "productos": [
   {
+   "nombre": "UFO LED TRICOLOR 50W",
+   "descripcion": "SATURN",
+   "precio": "",
+   "categoria": "2",
+   "tipo": 2,
+   "visible": true,
+   "imagen": "img/bd6af5dd-eb58-4d3d-a929-47f779593c3b.webp"
+  },
+  {
    "nombre": "REFLECTOR SOLAR DE 100W",
    "descripcion": "ILUMINACION POTENTE",
    "precio": "",
