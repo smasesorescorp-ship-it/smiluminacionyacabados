@@ -1,0 +1,102 @@
+<!doctype html><html lang="es"><meta charset=utf-8><meta name="viewport" content="width=device-width,initial-scale=1"><title>SM · Administración</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f6f7;color:#112f39;font:15px Arial,sans-serif}header,nav,.row,article{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header{background:#102c36;color:white;padding:20px 5%}header b{background:#ffda22;color:#102c36;font-size:24px;letter-spacing:-2px;padding:8px 12px;border-radius:9px}header span{margin-right:auto;font-weight:bold}button,input,select{font:inherit;padding:12px;border:1px solid #d3dfe3;border-radius:9px;background:white;color:inherit;max-width:100%}button{cursor:pointer;color:#102c36;font-weight:bold}button:hover{border-color:#167f83}.main,nav .on{background:#ffda22;border-color:#ffda22}main{max-width:1140px;margin:28px auto;padding:0 4%}nav{margin:22px 0;gap:6px}nav button{background:transparent;border-color:transparent}h1{font-size:clamp(26px,4vw,36px);letter-spacing:-1px;margin:15px 0}.row h1,article div{flex:1}article{background:white;border-radius:13px;margin:9px 0;padding:12px 16px;box-shadow:0 2px 4px #15374108}article img{width:70px;height:64px;object-fit:contain;border-radius:7px;background:#f5f7f7}article div{min-width:110px;overflow-wrap:anywhere}small{display:block;margin-top:6px;color:#526e78;line-height:1.5}dialog{border:0;width:510px;max-width:96%;border-radius:18px;color:inherit;padding:24px}dialog::backdrop{background:#092936ab}label{display:block;margin:14px 0;font-weight:bold}label input:not([type=checkbox]),label select{display:block;width:100%;margin-top:6px;font-weight:400}#photo{width:100%;height:140px;object-fit:contain;background:#f6f8f9}.danger{color:#a72525}#notice{padding:14px;background:#dcefee;border-radius:9px;line-height:1.5}#search{width:100%;margin:12px 0}#login{max-width:390px;margin:12vh auto}#frame{width:100%;height:76vh;border:0}#preview{width:1200px}button:disabled{opacity:.55}fieldset{border:1px solid #ddd;border-radius:9px}fieldset label{font-weight:400;margin:6px} [hidden]{display:none!important}
+</style>
+<header><b>SM</b><span>Administración</span><button id="see">Ver web ↗</button><button class="main" id="publish">Publicar cambios</button></header>
+<main><div id="notice"></div>
+<form id="login" hidden><h1>Acceso privado</h1><label>Contraseña<input type=password required autocomplete=current-password id="pass"></label><button class=main>Ingresar</button></form>
+<section hidden id="panel"><nav></nav><div class=row><h1></h1><button id="newItem" class=main>+ Agregar</button></div><input id="search" placeholder="Buscar por nombre o descripción"><div id="items"></div></section></main>
+<dialog id="edit"><form id="fields"></form></dialog><dialog id="preview"><button onclick="this.parentElement.close()">Volver al panel</button><iframe id="frame"></iframe></dialog>
+<script>
+const $=s=>document.querySelector(s),demo=!!window.datos,notice=$('#notice'),panel=$('#panel'),login=$('#login'),publish=$('#publish'),edit=$('#edit'),form=$('#fields'),search=$('#search')
+let d,key='productos',token='',rev,dirty=false
+const tabs={productos:'Productos',catalogos:'Catálogos',categorias:'Categorías',portadas:'Portadas',negocio:'Contacto y textos'}
+const labels={nombre:'Nombre',descripcion:'Descripción',precio:'Precio en soles (opcional)',visible:'Mostrar en la web',categoria:'Categoría',tipo:'Filtro de iluminación',marca:'Nombre comercial',titulo:'Título',destacado:'Texto destacado',principal:'WhatsApp principal con 51',secundario:'Segundo WhatsApp con 51',correo:'Correo de cotización'}
+function add(p,t,v){let el=document.createElement(t);if(v!=null)el.textContent=v;p.append(el);return el}
+function btn(p,t,fn){let b=add(p,'button',t);b.type='button';b.onclick=fn;return b}
+function start(){
+panel.hidden=true;login.hidden=demo;publish.hidden=!demo;$('#see').hidden=!demo
+notice.textContent=demo?'Modo de prueba · Los cambios solo duran hasta cerrar o recargar esta pestaña.':'Usa la clave de administración de SM.'
+if(demo){d=window.datos;publish.textContent='Probar cambios';show()}
+}
+async function api(url,body){
+let r=await fetch(url,{method:'POST',headers:{'Content-Type':'application/json',Authorization:'Bearer '+token},body:JSON.stringify(body)})
+if(!r.ok)throw Error(await r.text());return r.json()
+}
+login.onsubmit=async e=>{e.preventDefault();try{let r=await api('/login',{password:$('#pass').value});token=r.token;rev=r.rev;d=r.data;login.reset();notice.textContent='Sesión iniciada. Los cambios se publican juntos.';show()}catch(err){notice.textContent=err.message}}
+function show(){
+panel.hidden=login.hidden=false;login.hidden=true;publish.hidden=$('#see').hidden=false
+let nav=$('nav');nav.replaceChildren()
+for(let k in tabs)btn(nav,tabs[k],()=>{key=k;search.value='';show()}).className=key===k?'on':''
+let fixed=['negocio','portadas'].includes(key)
+$('#newItem').hidden=fixed;search.hidden=fixed
+let rows=key==='negocio'?[d.negocio]:d[key]
+$('#panel h1').textContent=tabs[key]+(fixed?'':' · '+rows.length)
+let list=$('#items');list.replaceChildren()
+rows.forEach((x,i)=>{
+if(![x.nombre,x.marca,x.descripcion].join(' ').toLowerCase().includes(search.value.toLowerCase()))return
+let a=add(list,'article'),img=add(a,'img');img.loading='lazy';img.src=x.imagen
+let box=add(a,'div');add(box,'strong',x.nombre||x.marca)
+add(box,'small',[x.visible===false?'Oculto':'',x.descripcion,x.precio?'S/ '+x.precio:'',x.correo].filter(Boolean).join(' · '))
+btn(a,'Editar',()=>editor(x,i))
+})
+if(!list.children.length)add(list,'p','Sin resultados.')
+}
+search.oninput=show
+$('#newItem').onclick=()=>editor(({productos:{nombre:'',descripcion:'',precio:'',categoria:'2',tipo:1,visible:true},catalogos:{nombre:'',categorias:[],visible:true},categorias:{id:crypto.randomUUID(),nombre:''}})[key],-1)
+function changed(){dirty=true;notice.textContent=(demo?'Prueba local · Pulsa «Probar cambios» para ver la web.':'Cambios pendientes. Pulsa «Publicar cambios» para enviarlos a GitHub.');show()}
+function editor(item,i){
+let x=structuredClone(item),cats=d.categorias.filter(c=>c.id!=='7')
+form.replaceChildren();add(form,'h2',i<0?'Agregar':'Editar')
+let img=add(form,'img');img.id='photo';img.src=x.imagen||'';img.hidden=!x.imagen
+let file=add(add(form,'label',key==='catalogos'?'Página del catálogo (imagen)':'Imagen'),'input');file.type='file';file.accept='image/jpeg,image/png,image/webp';file.required=!x.imagen
+file.onchange=()=>{if(file.files[0]){img.src=URL.createObjectURL(file.files[0]);img.hidden=false}}
+for(let k in x){
+if(k==='id'||k==='imagen')continue
+if(k==='categorias'){
+let f=add(form,'fieldset');add(f,'legend','Mostrar también en')
+cats.forEach(c=>{let a=add(add(f,'label',c.nombre),'input');a.type='checkbox';a.checked=x[k].includes(c.id);a.onchange=()=>x[k]=a.checked?[...x[k],c.id]:x[k].filter(t=>t!==c.id)})
+continue}
+let l=add(form,'label',labels[k]),sel=['categoria','tipo'].includes(k),a=add(l,sel?'select':'input')
+if(sel){
+let opts=k==='tipo'?['Spots','Downlights','Decorativa','Recargables','Con sensor'].map((nombre,j)=>({nombre,id:j+1})):cats
+opts.forEach(c=>add(a,'option',c.nombre).value=c.id)
+if(k==='tipo')l.hidden=x.categoria!=='2'
+}else if(k==='visible'){a.type='checkbox';a.checked=x[k]}
+else if(k==='precio'){a.type='number';a.min=0;a.step='0.01'}
+else if(k==='correo')a.type='email'
+else if(['principal','secundario'].includes(k))a.pattern='51[0-9]{9}'
+a.required=!['precio','visible','descripcion'].includes(k);a.value=x[k]
+a.oninput=()=>{x[k]=k==='visible'?a.checked:k==='tipo'?+a.value:a.value.trim();if(k==='categoria')form.querySelectorAll('select')[1].parentElement.hidden=x[k]!=='2'}
+}
+let row=add(form,'div');row.className='row'
+let save=add(row,'button','Guardar');save.className='main'
+btn(row,'Cancelar',()=>edit.close())
+if(i>=0&&!['negocio','portadas'].includes(key)&&!(key==='categorias'&&['2','7'].includes(x.id)))btn(row,'Eliminar',()=>{
+if(key==='categorias'&&(d.productos.some(y=>y.categoria===x.id)||d.catalogos.some(y=>y.categorias.includes(x.id))))return alert('Reasigna primero los productos y páginas de esta categoría.')
+if(confirm('¿Eliminar este elemento?')){d[key].splice(i,1);edit.close();changed()}
+}).className='danger'
+form.onsubmit=async e=>{e.preventDefault();save.disabled=true
+try{
+if(file.files[0]){
+let pic=await createImageBitmap(file.files[0]),c=document.createElement('canvas'),s=Math.min(1,2200/Math.max(pic.width,pic.height))
+c.width=Math.max(1,pic.width*s);c.height=Math.max(1,pic.height*s);c.getContext('2d').drawImage(pic,0,0,c.width,c.height);x.imagen=c.toDataURL('image/webp',.88)
+if(!x.imagen.startsWith('data:image/webp')||x.imagen.length>3500000)throw Error('Usa una imagen más pequeña y un navegador compatible con WebP.')
+}
+if(key==='negocio')d.negocio=x;else if(i<0)d[key].unshift(x);else d[key][i]=x
+edit.close();search.value='';changed()
+}catch(err){alert(err.message)}finally{save.disabled=false}}
+edit.showModal()
+}
+$('#see').onclick=()=>{if(!demo)return window.open('/','_blank','noopener')
+$('#frame').srcdoc=window.template.replace('/*DATOS*/',()=> 'window.datos='+JSON.stringify(d).replaceAll('<','\\u003c')+';')
+$('#preview').showModal()}
+publish.onclick=async()=>{
+if(demo)return $('#see').click()
+if(!dirty||!confirm('¿Publicar los cambios en GitHub?'))return
+publish.disabled=true;panel.inert=true;notice.textContent='Enviando cambios…'
+try{let r=await api('/publish',{data:d,rev});d=r.data;rev=r.rev;dirty=false;notice.textContent='Guardado en GitHub. Render está pendiente de actualizar la web.';show()}
+catch(err){notice.textContent=err.message}finally{publish.disabled=false;panel.inert=false}}
+window.onbeforeunload=e=>{if(dirty&&!demo){e.preventDefault();e.returnValue=true}}
+start()
+</script></html>

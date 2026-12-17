@@ -1,0 +1,2079 @@
+{
+ "negocio": {
+  "marca": "SM Iluminación & Acabados",
+  "titulo": "Acabados que",
+  "destacado": "inspiran espacios",
+  "descripcion": "Encuentra pisos, revestimientos, griferías e iluminación para tu próximo proyecto.",
+  "principal": "51931224988",
+  "secundario": "51908874355",
+  "correo": "s.m.iluminacionyacabados@gmail.com",
+  "imagen": "img/8.webp"
+ },
+ "portadas": [
+  {
+   "nombre": "Porcelanatos",
+   "imagen": "img/0.webp"
+  },
+  {
+   "nombre": "Acabados de interior",
+   "imagen": "img/1.webp"
+  },
+  {
+   "nombre": "Iluminación exterior",
+   "imagen": "img/2.webp"
+  }
+ ],
+ "categorias": [
+  {
+   "id": "0",
+   "nombre": "Pisos y porcelanatos",
+   "imagen": "img/3.webp"
+  },
+  {
+   "id": "1",
+   "nombre": "Baños y griferías",
+   "imagen": "img/4.webp"
+  },
+  {
+   "id": "2",
+   "nombre": "Iluminación",
+   "imagen": "img/2.webp"
+  },
+  {
+   "id": "3",
+   "nombre": "Revestimientos",
+   "imagen": "img/0.webp"
+  },
+  {
+   "id": "4",
+   "nombre": "Ferretería",
+   "imagen": "img/5.webp"
+  },
+  {
+   "id": "5",
+   "nombre": "Muebles de oficina",
+   "imagen": "img/6.webp"
+  },
+  {
+   "id": "6",
+   "nombre": "Seguridad industrial",
+   "imagen": "img/7.webp"
+  },
+  {
+   "id": "7",
+   "nombre": "Todos los catálogos",
+   "imagen": "img/1.webp"
+  }
+ ],
+ "productos": [
+  {
+   "nombre": "Spot Smart RGB 12 W",
+   "descripcion": "Control por app · 900 lm",
+   "precio": "",
+   "categoria": "2",
+   "tipo": 1,
+   "imagen": "img/239.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Spot blanco 9 W",
+   "descripcion": "Luz fría · 6500 K · 900 lm",
+   "precio": "",
+   "categoria": "2",
+   "tipo": 1,
+   "imagen": "img/240.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Spot blanco 15 W",
+   "descripcion": "Luz cálida · 3000 K · 1350 lm",
+   "precio": "",
+   "categoria": "2",
+   "tipo": 1,
+   "imagen": "img/241.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Spot negro 15 W · Luz fría",
+   "descripcion": "6500 K · 1350 lm · 125 mm",
+   "precio": "",
+   "categoria": "2",
+   "tipo": 1,
+   "imagen": "img/242.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Spot negro 15 W · Tricolor",
+   "descripcion": "3500 / 4500 / 6500 K · 1350 lm",
+   "precio": "",
+   "categoria": "2",
+   "tipo": 1,
+   "imagen": "img/243.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Downlight redondo 6 W",
+   "descripcion": "Tricolor · 560 lm · Aluminio",
+   "precio": "",
+   "categoria": "2",
+   "tipo": 2,
+   "imagen": "img/244.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Downlight redondo 12 W",
+   "descripcion": "Tricolor · 1120 lm · Aluminio",
+   "precio": "",
+   "categoria": "2",
+   "tipo": 2,
+   "imagen": "img/245.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Downlight Frameless 24 W",
+   "descripcion": "Tricolor · Sin marco · PVC",
+   "precio": "",
+   "categoria": "2",
+   "tipo": 2,
+   "imagen": "img/246.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Downlight Frameless 36 W",
+   "descripcion": "Tricolor · 3600 lm · PVC",
+   "precio": "",
+   "categoria": "2",
+   "tipo": 2,
+   "imagen": "img/247.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Downlight 20 W · Luz cálida",
+   "descripcion": "Sensor de movimiento · 3500 K · 2000 lm",
+   "precio": "",
+   "categoria": "2",
+   "tipo": 5,
+   "imagen": "img/248.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Downlight 20 W · Luz fría",
+   "descripcion": "Sensor de movimiento · 6500 K · 2000 lm",
+   "precio": "",
+   "categoria": "2",
+   "tipo": 5,
+   "imagen": "img/249.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Panel hexagonal LED",
+   "descripcion": "24 piezas · 7 W por pieza",
+   "precio": "",
+   "categoria": "2",
+   "tipo": 3,
+   "imagen": "img/250.webp",
+   "visible": true
+  },
+  {
+   "nombre": "UFO Osaka 20 W",
+   "descripcion": "Tricolor · Base E27 · 1500 lm",
+   "precio": "",
+   "categoria": "2",
+   "tipo": 3,
+   "imagen": "img/251.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Antorcha LED 2 W",
+   "descripcion": "Luz cálida · Sensor de movimiento · USB",
+   "precio": "",
+   "categoria": "2",
+   "tipo": 5,
+   "imagen": "img/252.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Luz guía 1 W",
+   "descripcion": "Sensor de movimiento · 180 lm · USB",
+   "precio": "",
+   "categoria": "2",
+   "tipo": 5,
+   "imagen": "img/253.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Undercabinet Slim 3 W",
+   "descripcion": "Tricolor · Sensor de movimiento · USB",
+   "precio": "",
+   "categoria": "2",
+   "tipo": 5,
+   "imagen": "img/254.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Lámpara Touch 3 W",
+   "descripcion": "Tricolor · Magnética · USB",
+   "precio": "",
+   "categoria": "2",
+   "tipo": 4,
+   "imagen": "img/255.webp",
+   "visible": true
+  }
+ ],
+ "catalogos": [
+  {
+   "nombre": "Pisos · pág. 6",
+   "categorias": [
+    "0"
+   ],
+   "imagen": "img/9.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 7",
+   "categorias": [
+    "0"
+   ],
+   "imagen": "img/10.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 8",
+   "categorias": [
+    "0"
+   ],
+   "imagen": "img/11.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 9",
+   "categorias": [
+    "0"
+   ],
+   "imagen": "img/12.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 10",
+   "categorias": [
+    "0"
+   ],
+   "imagen": "img/13.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 11",
+   "categorias": [
+    "0"
+   ],
+   "imagen": "img/14.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 12",
+   "categorias": [
+    "0"
+   ],
+   "imagen": "img/15.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 13",
+   "categorias": [
+    "0"
+   ],
+   "imagen": "img/16.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 14",
+   "categorias": [
+    "0"
+   ],
+   "imagen": "img/17.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 15",
+   "categorias": [
+    "0"
+   ],
+   "imagen": "img/18.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 16",
+   "categorias": [
+    "0"
+   ],
+   "imagen": "img/19.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 17",
+   "categorias": [
+    "0"
+   ],
+   "imagen": "img/20.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 18",
+   "categorias": [
+    "0"
+   ],
+   "imagen": "img/21.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 19",
+   "categorias": [
+    "0"
+   ],
+   "imagen": "img/22.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 20",
+   "categorias": [
+    "0"
+   ],
+   "imagen": "img/23.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 22",
+   "categorias": [
+    "0"
+   ],
+   "imagen": "img/24.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 23",
+   "categorias": [
+    "0"
+   ],
+   "imagen": "img/25.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 24",
+   "categorias": [
+    "0"
+   ],
+   "imagen": "img/26.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 25",
+   "categorias": [
+    "0"
+   ],
+   "imagen": "img/27.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 26",
+   "categorias": [
+    "0"
+   ],
+   "imagen": "img/28.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 27",
+   "categorias": [
+    "0"
+   ],
+   "imagen": "img/29.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 28",
+   "categorias": [
+    "0"
+   ],
+   "imagen": "img/30.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 29",
+   "categorias": [
+    "0"
+   ],
+   "imagen": "img/31.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 30",
+   "categorias": [
+    "0"
+   ],
+   "imagen": "img/32.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 31",
+   "categorias": [
+    "0"
+   ],
+   "imagen": "img/33.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 32",
+   "categorias": [
+    "0"
+   ],
+   "imagen": "img/34.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 33",
+   "categorias": [
+    "0"
+   ],
+   "imagen": "img/35.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 34",
+   "categorias": [
+    "0"
+   ],
+   "imagen": "img/36.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 35",
+   "categorias": [
+    "0"
+   ],
+   "imagen": "img/37.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 36",
+   "categorias": [
+    "0"
+   ],
+   "imagen": "img/38.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 37",
+   "categorias": [
+    "0"
+   ],
+   "imagen": "img/39.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 38",
+   "categorias": [
+    "0"
+   ],
+   "imagen": "img/40.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 39",
+   "categorias": [
+    "0"
+   ],
+   "imagen": "img/41.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 40",
+   "categorias": [
+    "0"
+   ],
+   "imagen": "img/42.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 41",
+   "categorias": [
+    "0"
+   ],
+   "imagen": "img/43.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 42",
+   "categorias": [
+    "0"
+   ],
+   "imagen": "img/44.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 43",
+   "categorias": [
+    "0"
+   ],
+   "imagen": "img/45.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 44",
+   "categorias": [
+    "0"
+   ],
+   "imagen": "img/46.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 45",
+   "categorias": [
+    "0"
+   ],
+   "imagen": "img/47.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 46",
+   "categorias": [
+    "0"
+   ],
+   "imagen": "img/48.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 47",
+   "categorias": [
+    "0"
+   ],
+   "imagen": "img/49.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 48",
+   "categorias": [
+    "0"
+   ],
+   "imagen": "img/50.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 49",
+   "categorias": [
+    "0"
+   ],
+   "imagen": "img/51.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 50",
+   "categorias": [
+    "0"
+   ],
+   "imagen": "img/52.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 51",
+   "categorias": [
+    "0"
+   ],
+   "imagen": "img/53.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 52",
+   "categorias": [
+    "0"
+   ],
+   "imagen": "img/54.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 53",
+   "categorias": [
+    "0"
+   ],
+   "imagen": "img/55.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 54",
+   "categorias": [
+    "0"
+   ],
+   "imagen": "img/56.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 55",
+   "categorias": [
+    "0"
+   ],
+   "imagen": "img/57.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 56",
+   "categorias": [
+    "0"
+   ],
+   "imagen": "img/58.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 57",
+   "categorias": [
+    "0"
+   ],
+   "imagen": "img/59.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 58",
+   "categorias": [
+    "0"
+   ],
+   "imagen": "img/60.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 59",
+   "categorias": [
+    "0"
+   ],
+   "imagen": "img/61.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 60",
+   "categorias": [
+    "0"
+   ],
+   "imagen": "img/62.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 61",
+   "categorias": [
+    "0"
+   ],
+   "imagen": "img/63.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 62",
+   "categorias": [
+    "0"
+   ],
+   "imagen": "img/64.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 63",
+   "categorias": [
+    "0"
+   ],
+   "imagen": "img/65.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 64",
+   "categorias": [
+    "0"
+   ],
+   "imagen": "img/66.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 65",
+   "categorias": [
+    "0"
+   ],
+   "imagen": "img/67.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 66",
+   "categorias": [
+    "0"
+   ],
+   "imagen": "img/68.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 67",
+   "categorias": [
+    "0"
+   ],
+   "imagen": "img/69.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 68",
+   "categorias": [
+    "0"
+   ],
+   "imagen": "img/70.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 69",
+   "categorias": [
+    "0"
+   ],
+   "imagen": "img/71.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 70",
+   "categorias": [
+    "0"
+   ],
+   "imagen": "img/72.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 71",
+   "categorias": [
+    "0"
+   ],
+   "imagen": "img/73.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 72",
+   "categorias": [
+    "0"
+   ],
+   "imagen": "img/74.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 73",
+   "categorias": [
+    "0"
+   ],
+   "imagen": "img/75.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 74",
+   "categorias": [
+    "0"
+   ],
+   "imagen": "img/76.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 75",
+   "categorias": [
+    "0"
+   ],
+   "imagen": "img/77.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 76",
+   "categorias": [
+    "0"
+   ],
+   "imagen": "img/78.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 77",
+   "categorias": [
+    "0"
+   ],
+   "imagen": "img/79.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 78",
+   "categorias": [
+    "0"
+   ],
+   "imagen": "img/80.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 79",
+   "categorias": [
+    "0"
+   ],
+   "imagen": "img/81.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 80",
+   "categorias": [
+    "0"
+   ],
+   "imagen": "img/82.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 81",
+   "categorias": [
+    "0"
+   ],
+   "imagen": "img/83.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 82",
+   "categorias": [
+    "0"
+   ],
+   "imagen": "img/84.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 83",
+   "categorias": [
+    "0"
+   ],
+   "imagen": "img/85.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 84",
+   "categorias": [
+    "0"
+   ],
+   "imagen": "img/86.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 85",
+   "categorias": [
+    "0"
+   ],
+   "imagen": "img/87.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 86",
+   "categorias": [
+    "0"
+   ],
+   "imagen": "img/88.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 87",
+   "categorias": [
+    "0"
+   ],
+   "imagen": "img/89.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 88",
+   "categorias": [
+    "0"
+   ],
+   "imagen": "img/90.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 89",
+   "categorias": [
+    "0"
+   ],
+   "imagen": "img/91.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 90",
+   "categorias": [
+    "0"
+   ],
+   "imagen": "img/92.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 91",
+   "categorias": [
+    "0"
+   ],
+   "imagen": "img/93.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 92",
+   "categorias": [
+    "0"
+   ],
+   "imagen": "img/94.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 93",
+   "categorias": [
+    "0"
+   ],
+   "imagen": "img/95.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 94",
+   "categorias": [
+    "0"
+   ],
+   "imagen": "img/96.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 95",
+   "categorias": [
+    "3"
+   ],
+   "imagen": "img/97.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 96",
+   "categorias": [
+    "3"
+   ],
+   "imagen": "img/98.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 97",
+   "categorias": [
+    "3"
+   ],
+   "imagen": "img/99.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 98",
+   "categorias": [
+    "3"
+   ],
+   "imagen": "img/100.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 99",
+   "categorias": [
+    "3"
+   ],
+   "imagen": "img/101.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 100",
+   "categorias": [
+    "3"
+   ],
+   "imagen": "img/102.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 101",
+   "categorias": [
+    "3"
+   ],
+   "imagen": "img/103.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 102",
+   "categorias": [
+    "3"
+   ],
+   "imagen": "img/104.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 103",
+   "categorias": [
+    "3"
+   ],
+   "imagen": "img/105.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 104",
+   "categorias": [
+    "3"
+   ],
+   "imagen": "img/106.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 105",
+   "categorias": [
+    "3"
+   ],
+   "imagen": "img/107.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 106",
+   "categorias": [
+    "3"
+   ],
+   "imagen": "img/108.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 107",
+   "categorias": [
+    "3"
+   ],
+   "imagen": "img/109.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 108",
+   "categorias": [
+    "3"
+   ],
+   "imagen": "img/110.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 109",
+   "categorias": [
+    "3"
+   ],
+   "imagen": "img/111.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 110",
+   "categorias": [
+    "3"
+   ],
+   "imagen": "img/112.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 111",
+   "categorias": [
+    "3"
+   ],
+   "imagen": "img/113.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 112",
+   "categorias": [
+    "3"
+   ],
+   "imagen": "img/114.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 113",
+   "categorias": [
+    "3"
+   ],
+   "imagen": "img/115.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 114",
+   "categorias": [
+    "3"
+   ],
+   "imagen": "img/116.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 115",
+   "categorias": [
+    "3"
+   ],
+   "imagen": "img/117.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 116",
+   "categorias": [
+    "3"
+   ],
+   "imagen": "img/118.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 117",
+   "categorias": [
+    "3"
+   ],
+   "imagen": "img/119.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 118",
+   "categorias": [
+    "3"
+   ],
+   "imagen": "img/120.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 119",
+   "categorias": [
+    "3"
+   ],
+   "imagen": "img/121.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 120",
+   "categorias": [
+    "3"
+   ],
+   "imagen": "img/122.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 121",
+   "categorias": [
+    "3"
+   ],
+   "imagen": "img/123.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 122",
+   "categorias": [
+    "3"
+   ],
+   "imagen": "img/124.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 123",
+   "categorias": [
+    "3"
+   ],
+   "imagen": "img/125.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 124",
+   "categorias": [
+    "3"
+   ],
+   "imagen": "img/126.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 125",
+   "categorias": [
+    "3"
+   ],
+   "imagen": "img/127.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 126",
+   "categorias": [
+    "3"
+   ],
+   "imagen": "img/128.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 127",
+   "categorias": [
+    "3"
+   ],
+   "imagen": "img/129.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 128",
+   "categorias": [
+    "3"
+   ],
+   "imagen": "img/130.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 129",
+   "categorias": [
+    "3"
+   ],
+   "imagen": "img/131.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 130",
+   "categorias": [
+    "3"
+   ],
+   "imagen": "img/132.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 131",
+   "categorias": [
+    "3"
+   ],
+   "imagen": "img/133.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 132",
+   "categorias": [
+    "3"
+   ],
+   "imagen": "img/134.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 133",
+   "categorias": [
+    "3"
+   ],
+   "imagen": "img/135.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 134",
+   "categorias": [
+    "3"
+   ],
+   "imagen": "img/136.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 135",
+   "categorias": [
+    "3"
+   ],
+   "imagen": "img/137.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 136",
+   "categorias": [
+    "3"
+   ],
+   "imagen": "img/138.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 137",
+   "categorias": [
+    "3"
+   ],
+   "imagen": "img/139.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 138",
+   "categorias": [
+    "3"
+   ],
+   "imagen": "img/140.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 139",
+   "categorias": [
+    "3"
+   ],
+   "imagen": "img/141.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 140",
+   "categorias": [
+    "3"
+   ],
+   "imagen": "img/142.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 141",
+   "categorias": [
+    "3"
+   ],
+   "imagen": "img/143.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 142",
+   "categorias": [
+    "3"
+   ],
+   "imagen": "img/144.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 143",
+   "categorias": [
+    "3"
+   ],
+   "imagen": "img/145.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 144",
+   "categorias": [
+    "3"
+   ],
+   "imagen": "img/146.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 145",
+   "categorias": [
+    "3"
+   ],
+   "imagen": "img/147.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 146",
+   "categorias": [
+    "3"
+   ],
+   "imagen": "img/148.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 147",
+   "categorias": [
+    "3"
+   ],
+   "imagen": "img/149.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 148",
+   "categorias": [
+    "3"
+   ],
+   "imagen": "img/150.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 150",
+   "categorias": [
+    "3"
+   ],
+   "imagen": "img/151.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 151",
+   "categorias": [
+    "3"
+   ],
+   "imagen": "img/152.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 152",
+   "categorias": [
+    "3"
+   ],
+   "imagen": "img/153.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 153",
+   "categorias": [
+    "3"
+   ],
+   "imagen": "img/154.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 154",
+   "categorias": [
+    "3"
+   ],
+   "imagen": "img/155.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 155",
+   "categorias": [
+    "3"
+   ],
+   "imagen": "img/156.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 156",
+   "categorias": [
+    "3"
+   ],
+   "imagen": "img/157.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 157",
+   "categorias": [
+    "3"
+   ],
+   "imagen": "img/158.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 158",
+   "categorias": [
+    "3"
+   ],
+   "imagen": "img/159.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 159",
+   "categorias": [
+    "3"
+   ],
+   "imagen": "img/160.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 160",
+   "categorias": [
+    "3"
+   ],
+   "imagen": "img/161.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 161",
+   "categorias": [
+    "3"
+   ],
+   "imagen": "img/162.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 162",
+   "categorias": [
+    "3"
+   ],
+   "imagen": "img/163.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 163",
+   "categorias": [
+    "3"
+   ],
+   "imagen": "img/164.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 164",
+   "categorias": [
+    "3"
+   ],
+   "imagen": "img/165.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 165",
+   "categorias": [
+    "3"
+   ],
+   "imagen": "img/166.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 166",
+   "categorias": [
+    "3"
+   ],
+   "imagen": "img/167.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 167",
+   "categorias": [
+    "3"
+   ],
+   "imagen": "img/168.webp",
+   "visible": true
+  },
+  {
+   "nombre": "Pisos · pág. 168",
+   "categorias": [
+    "3"
+   ],
+   "imagen": "img/169.webp",
+   "visible": true
+  },
+  {
+   "nombre": "General 2026 · pág. 6",
+   "categorias": [
+    "1"
+   ],
+   "imagen": "img/170.webp",
+   "visible": true
+  },
+  {
+   "nombre": "General 2026 · pág. 7",
+   "categorias": [
+    "1"
+   ],
+   "imagen": "img/171.webp",
+   "visible": true
+  },
+  {
+   "nombre": "General 2026 · pág. 8",
+   "categorias": [
+    "1"
+   ],
+   "imagen": "img/172.webp",
+   "visible": true
+  },
+  {
+   "nombre": "General 2026 · pág. 9",
+   "categorias": [
+    "1"
+   ],
+   "imagen": "img/173.webp",
+   "visible": true
+  },
+  {
+   "nombre": "General 2026 · pág. 10",
+   "categorias": [
+    "1"
+   ],
+   "imagen": "img/174.webp",
+   "visible": true
+  },
+  {
+   "nombre": "General 2026 · pág. 11",
+   "categorias": [
+    "1"
+   ],
+   "imagen": "img/175.webp",
+   "visible": true
+  },
+  {
+   "nombre": "General 2026 · pág. 12",
+   "categorias": [
+    "1"
+   ],
+   "imagen": "img/176.webp",
+   "visible": true
+  },
+  {
+   "nombre": "General 2026 · pág. 13",
+   "categorias": [
+    "1"
+   ],
+   "imagen": "img/177.webp",
+   "visible": true
+  },
+  {
+   "nombre": "General 2026 · pág. 14",
+   "categorias": [
+    "1"
+   ],
+   "imagen": "img/178.webp",
+   "visible": true
+  },
+  {
+   "nombre": "General 2026 · pág. 15",
+   "categorias": [
+    "1"
+   ],
+   "imagen": "img/179.webp",
+   "visible": true
+  },
+  {
+   "nombre": "General 2026 · pág. 16",
+   "categorias": [
+    "1"
+   ],
+   "imagen": "img/180.webp",
+   "visible": true
+  },
+  {
+   "nombre": "General 2026 · pág. 17",
+   "categorias": [
+    "1"
+   ],
+   "imagen": "img/181.webp",
+   "visible": true
+  },
+  {
+   "nombre": "General 2026 · pág. 18",
+   "categorias": [
+    "1"
+   ],
+   "imagen": "img/182.webp",
+   "visible": true
+  },
+  {
+   "nombre": "General 2026 · pág. 19",
+   "categorias": [
+    "1"
+   ],
+   "imagen": "img/183.webp",
+   "visible": true
+  },
+  {
+   "nombre": "General 2026 · pág. 20",
+   "categorias": [
+    "1"
+   ],
+   "imagen": "img/184.webp",
+   "visible": true
+  },
+  {
+   "nombre": "General 2026 · pág. 21",
+   "categorias": [
+    "3"
+   ],
+   "imagen": "img/185.webp",
+   "visible": true
+  },
+  {
+   "nombre": "General 2026 · pág. 22",
+   "categorias": [
+    "3"
+   ],
+   "imagen": "img/186.webp",
+   "visible": true
+  },
+  {
+   "nombre": "General 2026 · pág. 24",
+   "categorias": [
+    "2"
+   ],
+   "imagen": "img/187.webp",
+   "visible": true
+  },
+  {
+   "nombre": "General 2026 · pág. 25",
+   "categorias": [
+    "2"
+   ],
+   "imagen": "img/188.webp",
+   "visible": true
+  },
+  {
+   "nombre": "General 2026 · pág. 26",
+   "categorias": [
+    "2"
+   ],
+   "imagen": "img/189.webp",
+   "visible": true
+  },
+  {
+   "nombre": "General 2026 · pág. 27",
+   "categorias": [
+    "2"
+   ],
+   "imagen": "img/190.webp",
+   "visible": true
+  },
+  {
+   "nombre": "General 2026 · pág. 28",
+   "categorias": [
+    "2"
+   ],
+   "imagen": "img/191.webp",
+   "visible": true
+  },
+  {
+   "nombre": "General 2026 · pág. 29",
+   "categorias": [
+    "2"
+   ],
+   "imagen": "img/192.webp",
+   "visible": true
+  },
+  {
+   "nombre": "General 2026 · pág. 31",
+   "categorias": [
+    "4"
+   ],
+   "imagen": "img/193.webp",
+   "visible": true
+  },
+  {
+   "nombre": "General 2026 · pág. 32",
+   "categorias": [
+    "4"
+   ],
+   "imagen": "img/194.webp",
+   "visible": true
+  },
+  {
+   "nombre": "General 2026 · pág. 33",
+   "categorias": [
+    "4"
+   ],
+   "imagen": "img/195.webp",
+   "visible": true
+  },
+  {
+   "nombre": "General 2026 · pág. 34",
+   "categorias": [
+    "4"
+   ],
+   "imagen": "img/196.webp",
+   "visible": true
+  },
+  {
+   "nombre": "General 2026 · pág. 35",
+   "categorias": [
+    "4"
+   ],
+   "imagen": "img/197.webp",
+   "visible": true
+  },
+  {
+   "nombre": "General 2026 · pág. 37",
+   "categorias": [
+    "0"
+   ],
+   "imagen": "img/198.webp",
+   "visible": true
+  },
+  {
+   "nombre": "General 2026 · pág. 38",
+   "categorias": [
+    "0"
+   ],
+   "imagen": "img/199.webp",
+   "visible": true
+  },
+  {
+   "nombre": "General 2026 · pág. 39",
+   "categorias": [
+    "0"
+   ],
+   "imagen": "img/200.webp",
+   "visible": true
+  },
+  {
+   "nombre": "General 2026 · pág. 40",
+   "categorias": [
+    "0"
+   ],
+   "imagen": "img/201.webp",
+   "visible": true
+  },
+  {
+   "nombre": "General 2026 · pág. 41",
+   "categorias": [
+    "0"
+   ],
+   "imagen": "img/202.webp",
+   "visible": true
+  },
+  {
+   "nombre": "General 2026 · pág. 42",
+   "categorias": [
+    "0"
+   ],
+   "imagen": "img/203.webp",
+   "visible": true
+  },
+  {
+   "nombre": "General 2026 · pág. 43",
+   "categorias": [
+    "0"
+   ],
+   "imagen": "img/204.webp",
+   "visible": true
+  },
+  {
+   "nombre": "General 2026 · pág. 44",
+   "categorias": [
+    "0"
+   ],
+   "imagen": "img/205.webp",
+   "visible": true
+  },
+  {
+   "nombre": "General 2026 · pág. 45",
+   "categorias": [
+    "0"
+   ],
+   "imagen": "img/206.webp",
+   "visible": true
+  },
+  {
+   "nombre": "General 2026 · pág. 46",
+   "categorias": [
+    "0"
+   ],
+   "imagen": "img/207.webp",
+   "visible": true
+  },
+  {
+   "nombre": "General 2026 · pág. 47",
+   "categorias": [
+    "0",
+    "3"
+   ],
+   "imagen": "img/208.webp",
+   "visible": true
+  },
+  {
+   "nombre": "General 2026 · pág. 48",
+   "categorias": [
+    "0",
+    "3"
+   ],
+   "imagen": "img/209.webp",
+   "visible": true
+  },
+  {
+   "nombre": "General 2026 · pág. 49",
+   "categorias": [
+    "3"
+   ],
+   "imagen": "img/210.webp",
+   "visible": true
+  },
+  {
+   "nombre": "General 2026 · pág. 50",
+   "categorias": [
+    "3"
+   ],
+   "imagen": "img/211.webp",
+   "visible": true
+  },
+  {
+   "nombre": "General 2026 · pág. 51",
+   "categorias": [
+    "3"
+   ],
+   "imagen": "img/212.webp",
+   "visible": true
+  },
+  {
+   "nombre": "General 2026 · pág. 52",
+   "categorias": [
+    "3"
+   ],
+   "imagen": "img/213.webp",
+   "visible": true
+  },
+  {
+   "nombre": "General 2026 · pág. 53",
+   "categorias": [
+    "3"
+   ],
+   "imagen": "img/214.webp",
+   "visible": true
+  },
+  {
+   "nombre": "General 2026 · pág. 54",
+   "categorias": [
+    "3"
+   ],
+   "imagen": "img/215.webp",
+   "visible": true
+  },
+  {
+   "nombre": "General 2026 · pág. 55",
+   "categorias": [
+    "3"
+   ],
+   "imagen": "img/216.webp",
+   "visible": true
+  },
+  {
+   "nombre": "General 2026 · pág. 56",
+   "categorias": [
+    "3"
+   ],
+   "imagen": "img/217.webp",
+   "visible": true
+  },
+  {
+   "nombre": "General 2026 · pág. 57",
+   "categorias": [
+    "0",
+    "3"
+   ],
+   "imagen": "img/218.webp",
+   "visible": true
+  },
+  {
+   "nombre": "General 2026 · pág. 58",
+   "categorias": [
+    "0",
+    "3"
+   ],
+   "imagen": "img/219.webp",
+   "visible": true
+  },
+  {
+   "nombre": "General 2026 · pág. 59",
+   "categorias": [
+    "0",
+    "3"
+   ],
+   "imagen": "img/220.webp",
+   "visible": true
+  },
+  {
+   "nombre": "General 2026 · pág. 60",
+   "categorias": [
+    "0",
+    "3"
+   ],
+   "imagen": "img/221.webp",
+   "visible": true
+  },
+  {
+   "nombre": "General 2026 · pág. 61",
+   "categorias": [
+    "0",
+    "3"
+   ],
+   "imagen": "img/222.webp",
+   "visible": true
+  },
+  {
+   "nombre": "General 2026 · pág. 62",
+   "categorias": [
+    "0",
+    "3"
+   ],
+   "imagen": "img/223.webp",
+   "visible": true
+  },
+  {
+   "nombre": "General 2026 · pág. 63",
+   "categorias": [
+    "0",
+    "3"
+   ],
+   "imagen": "img/224.webp",
+   "visible": true
+  },
+  {
+   "nombre": "General 2026 · pág. 64",
+   "categorias": [
+    "0",
+    "3"
+   ],
+   "imagen": "img/225.webp",
+   "visible": true
+  },
+  {
+   "nombre": "General 2026 · pág. 65",
+   "categorias": [
+    "0",
+    "3"
+   ],
+   "imagen": "img/226.webp",
+   "visible": true
+  },
+  {
+   "nombre": "General 2026 · pág. 66",
+   "categorias": [
+    "0",
+    "3"
+   ],
+   "imagen": "img/227.webp",
+   "visible": true
+  },
+  {
+   "nombre": "General 2026 · pág. 67",
+   "categorias": [
+    "0",
+    "3"
+   ],
+   "imagen": "img/228.webp",
+   "visible": true
+  },
+  {
+   "nombre": "General 2026 · pág. 68",
+   "categorias": [
+    "0",
+    "3"
+   ],
+   "imagen": "img/229.webp",
+   "visible": true
+  },
+  {
+   "nombre": "General 2026 · pág. 69",
+   "categorias": [
+    "5"
+   ],
+   "imagen": "img/230.webp",
+   "visible": true
+  },
+  {
+   "nombre": "General 2026 · pág. 70",
+   "categorias": [
+    "5"
+   ],
+   "imagen": "img/231.webp",
+   "visible": true
+  },
+  {
+   "nombre": "General 2026 · pág. 71",
+   "categorias": [
+    "5"
+   ],
+   "imagen": "img/232.webp",
+   "visible": true
+  },
+  {
+   "nombre": "General 2026 · pág. 73",
+   "categorias": [
+    "6"
+   ],
+   "imagen": "img/233.webp",
+   "visible": true
+  },
+  {
+   "nombre": "General 2026 · pág. 74",
+   "categorias": [
+    "6"
+   ],
+   "imagen": "img/234.webp",
+   "visible": true
+  },
+  {
+   "nombre": "General 2026 · pág. 75",
+   "categorias": [
+    "6"
+   ],
+   "imagen": "img/235.webp",
+   "visible": true
+  },
+  {
+   "nombre": "General 2026 · pág. 76",
+   "categorias": [
+    "6"
+   ],
+   "imagen": "img/236.webp",
+   "visible": true
+  },
+  {
+   "nombre": "General 2026 · pág. 77",
+   "categorias": [
+    "6"
+   ],
+   "imagen": "img/237.webp",
+   "visible": true
+  },
+  {
+   "nombre": "General 2026 · pág. 78",
+   "categorias": [
+    "6"
+   ],
+   "imagen": "img/238.webp",
+   "visible": true
+  }
+ ]
+}
