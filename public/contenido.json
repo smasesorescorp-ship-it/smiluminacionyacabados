@@ -67,6 +67,15 @@
  ],
  "productos": [
   {
+   "nombre": "PRUEBA PRTUEBA",
+   "descripcion": "PRUEBA PUREBA",
+   "precio": "100000",
+   "categoria": "2",
+   "tipo": 1,
+   "visible": true,
+   "imagen": "img/95ee2906-e502-4bf5-b9ee-483ed34409b8.webp"
+  },
+  {
    "nombre": "Spot Smart RGB 12 W",
    "descripcion": "Control por app · 900 lm",
    "precio": "",
