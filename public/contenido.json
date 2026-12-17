@@ -67,6 +67,15 @@
  ],
  "productos": [
   {
+   "nombre": "LAMPARA DE EMERGENCIA DAVID 6W",
+   "descripcion": "LUZ POTENTE",
+   "precio": "",
+   "categoria": "2",
+   "tipo": 4,
+   "visible": true,
+   "imagen": "img/1c10e3dd-9dca-4465-8347-18450def04b6.webp"
+  },
+  {
    "nombre": "UFO LED TRICOLOR 40W",
    "descripcion": "SATURN",
    "precio": "",
