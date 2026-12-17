@@ -67,6 +67,15 @@
  ],
  "productos": [
   {
+   "nombre": "REFLECTOR SOLAR DE 100W",
+   "descripcion": "ILUMINACION POTENTE",
+   "precio": "",
+   "categoria": "2",
+   "tipo": 4,
+   "visible": true,
+   "imagen": "img/71c71be4-5de4-4c1c-a612-6f6d8a64eb59.webp"
+  },
+  {
    "nombre": "Spot Smart RGB 12 W",
    "descripcion": "Control por app · 900 lm",
    "precio": "",
