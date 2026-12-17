@@ -72,6 +72,15 @@
  ],
  "productos": [
   {
+   "nombre": "BOWL DE LOZA VITRIFICADA",
+   "descripcion": "COD. 499-36-T",
+   "precio": "",
+   "categoria": "184bfada-3450-4625-b551-efb6fe847e1e",
+   "tipo": 1,
+   "visible": true,
+   "imagen": "img/c551b542-7728-4949-89b5-643208776874.webp"
+  },
+  {
    "nombre": "LAMPARA DE EMERGENCIA DAVID 6W",
    "descripcion": "LUZ POTENTE",
    "precio": "",
