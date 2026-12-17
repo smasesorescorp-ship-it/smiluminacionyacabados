@@ -67,6 +67,15 @@
  ],
  "productos": [
   {
+   "nombre": "UFO LED TRICOLOR 40W",
+   "descripcion": "SATURN",
+   "precio": "",
+   "categoria": "2",
+   "tipo": 2,
+   "visible": true,
+   "imagen": "img/4244ef2e-d98e-4e85-9cc7-7d4f7a1de3a1.webp"
+  },
+  {
    "nombre": "UFO LED TRICOLOR 50W",
    "descripcion": "SATURN",
    "precio": "",
