@@ -25,6 +25,11 @@
  ],
  "categorias": [
   {
+   "id": "184bfada-3450-4625-b551-efb6fe847e1e",
+   "nombre": "OVALINES - LAVABO",
+   "imagen": "img/e2795324-8b56-4306-8fd3-15f77f24a373.webp"
+  },
+  {
    "id": "0",
    "nombre": "Pisos y porcelanatos",
    "imagen": "img/3.webp"
